@@ -30,5 +30,11 @@
       # lewat boot.plymouth.themePackages.
     };
   };
-  zramSwap.enable = true;
+  # Punya gw pake zstd, setengah ram, dan prioritas 100. Kalo mau ganti silahkan
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 50;
+    priority = 100;
+  };
 }
